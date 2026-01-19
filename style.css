@@ -1,0 +1,58 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #8fd3f4, #c3eaff);
+  text-align: center;
+  padding: 30px;
+}
+
+.title {
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 8px;
+  margin: 5px;
+}
+
+button {
+  padding: 10px 16px;
+  margin: 6px;
+  border: none;
+  border-radius: 6px;
+  background: #6a7cff;
+  color: white;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+button:disabled:hover {
+  cursor: not-allowed;
+}
+
+
+.hide {
+  display: none;
+}
+
+.card {
+  max-width: 520px;
+  margin: 30px auto;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+#options button {
+  display: block;
+  width: 100%;
+  background: #6a7cff;
+  color: #333;
+}
+
+#options button:hover {
+  background: #dbe4ff;
+}

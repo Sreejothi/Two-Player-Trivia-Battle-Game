@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Two Player Trivia Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1 class="title">Two Player Trivia Game</h1>
+  <p class="tagline">Alternate turns • Difficulty-based points</p>
+</header>
+
+<div id="setup">
+  <input id="p1" placeholder="Player 1 name">
+  <input id="p2" placeholder="Player 2 name">
+  <p id="error" style="color:red;"></p>
+  <button id="start" disabled>Start Game</button>
+</div>
+
+<div id="categories" class="hide card">
+  <h2 id="round-title"></h2>
+  <div id="cat-list"></div>
+</div>
+
+<div id="question-screen" class="hide card">
+  <p id="turn"></p>
+  <p id="difficulty"></p>
+  <p id="question"></p>
+  <div id="options"></div>
+  <p id="result"></p>
+  <p id="scores"></p>
+  <button id="next" disabled>Next</button>
+</div>
+
+<div id="summary" class="hide card">
+  <h2>Round Summary</h2>
+  <p id="sum-scores"></p>
+  <button id="new-round">Next Round</button>
+  <button id="end">End Game</button>
+</div>
+
+<div id="final" class="hide card">
+  <h2>Final Result</h2>
+  <p id="final-text"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
